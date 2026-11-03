@@ -1,5 +1,5 @@
 var s = document.createElement('script');
-s.src = 'https://camiloluvino.github.io/roamFilter/roam-filter.js?v=' + Date.now();
+s.src = 'https://camiloluvino.github.io/roam-export-filter/roam-filter.js?v=' + Date.now();
 s.type = 'text/javascript';
 s.onload = function () {
     console.log('[Roam Export Filter] Loaded from GitHub Pages');

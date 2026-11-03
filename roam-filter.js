@@ -3,7 +3,7 @@
 // Date: 2026-10-21 04:34
 //
 // Created by Camilo Luvino
-// https://github.com/camiloluvino/roamExportFilter
+// https://github.com/camiloluvino/roam-export-filter
 //
 // Exports content filtered by tags using Datalog queries.
 // Works even when blocks are collapsed (unlike DOM-based approaches).
