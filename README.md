@@ -24,24 +24,13 @@ Plugin para Roam Research que exporta contenido filtrado usando consultas Datalo
 | **Smart Export** | Command Palette | Modal unificado de exportación |
 | **Export by Root Blocks** | Command Palette | Cada bloque raíz como archivo separado |
 
-## Instalación (CDN - Recomendada)
+## Instalación
 
 1. Ve a la página `[[roam/js]]` en tu grafo
 2. Crea un bloque `{{[[roam/js]]}}`
-3. Añade un code block con:
-
-```javascript
-var s = document.createElement('script');
-s.src = 'https://camiloluvino.github.io/roamFilter/roam-filter.js?v=' + Date.now();
-s.type = 'text/javascript';
-document.head.appendChild(s);
-```
-
-4. Refresca la página
-
-### Desarrollo Local (Opcional)
-
-Si estás modificando el código localmente, puedes usar el script `roam_loader.js` (cargándolo localmente en tu navegador) para probar los cambios sin necesidad de hacer push a GitHub Pages cada vez.
+3. Añade un bloque de código JavaScript.
+4. Copia y pega el contenido completo de `roam-filter.js`.
+5. Confirma con "Yes, I know what I'm doing" y recarga Roam.
 
 ## Desinstalar
 

@@ -16,20 +16,16 @@ Plugin para Roam Research que exporta contenido filtrado usando consultas Datalo
 roam-filter.js    ← ÚNICA FUENTE DE VERDAD
 ```
 
-Este archivo se sirve desde GitHub Pages y es cargado por Roam Research:
-```javascript
-s.src = 'https://camiloluvino.github.io/roamFilter/roam-filter.js';
-```
+El usuario instala copiando y pegando el contenido de este archivo en un bloque `{{[[roam/js]]}}` en Roam Research.
 
 ### Estructura del proyecto:
 
 ```
-roamExportFilter/
+roam-export-filter/
 ├── docs/                   ← Documentación adicional (CHANGELOG)
 ├── tests/                  ← Suite de tests (tests.html)
 ├── reference/              ← Archivos de referencia (documentación Roam API)
 ├── roam-filter.js          ← ÚNICA FUENTE DE VERDAD
-├── roam_loader.js          ← Script local para pruebas y carga del plugin
 ├── AI_INSTRUCTIONS.md      ← Reglas y lineamientos para Vibe Coding
 ├── STATUS.md               ← Estado actual del proyecto y pendientes
 ├── README.md               ← Documentación usuario
@@ -41,7 +37,7 @@ roamExportFilter/
 1. Actualiza la versión y fecha en las líneas 1-3 del archivo.
 2. Actualiza `docs/CHANGELOG.md` con los cambios realizados.
 3. Actualiza `STATUS.md` al final de la sesión.
-4. Haz push a GitHub para que los cambios se reflejen en GitHub Pages.
+4. Haz commit y push de los cambios a GitHub.
 
 ---
 
@@ -77,12 +73,9 @@ El flujo general de los datos en una exportación:
 
 **Roam Research no soporta ES modules (`import/export`)**. El código debe ejecutarse como un script único. Históricamente existió una carpeta `src/core/` con módulos separados, pero fue eliminada por estar obsoleta.
 
-### ¿Por qué se usa GitHub Pages?
+### ¿Cómo se instala el plugin?
 
-`roam-filter.js` se sirve desde GitHub Pages como CDN. Los usuarios cargan el plugin con:
-```javascript
-s.src = 'https://camiloluvino.github.io/roamFilter/roam-filter.js';
-```
+El usuario instala copiando y pegando `roam-filter.js` directamente en un bloque de código dentro de `{{[[roam/js]]}}` en Roam Research.
 
 ### Variable DEBUG
 
