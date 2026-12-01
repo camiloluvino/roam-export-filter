@@ -1,0 +1,28 @@
+name: Sync plugin to Roam graphs
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'roam-filter.js'
+  workflow_dispatch:
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Sync roam-filter.js to Roam graphs
+        env:
+          ROAM_CLOUD_TOKENS: ${{ secrets.ROAM_CLOUD_TOKENS }}
+        run: python scripts/sync_roam.py --page "roam/js/roamExportFilter" --file "roam-filter.js"
